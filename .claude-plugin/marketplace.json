@@ -4,7 +4,7 @@
     "name": "Opilot Team"
   },
   "metadata": {
-    "description": "Opilot skills for CLI setup, login, and read-only BXV data."
+    "description": "Opilot skills for CLI setup, login, and BXV data."
   },
   "plugins": [
     {

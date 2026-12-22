@@ -11,8 +11,9 @@ Agent skills for working with Opilot data from a local coding agent. This reposi
 | `opilot-asset-library` | Read-only Asset Library videos, scenes and audio through `opilot bxv assets` | `opilot-cli-install`, `opilot-login` |
 | `opilot-radar` | Read-only BXV Radar data through `opilot bxv radar` | `opilot-cli-install`, `opilot-login` |
 | `opilot-ads` | Read-only Ads Ranking, Ads Planning and Video Metrics through `opilot bxv ads-ranking`, `ads-planning` and `video-metrics` | `opilot-cli-install`, `opilot-login` |
+| `opilot-bxv-data` | BXV data questions through `opilot bxv data`: catalog context and glossary terms, guarded read-only BigQuery queries, and data gaps, feedback and glossary proposals written only after the user explicitly accepts | `opilot-cli-install`, `opilot-login` |
 
-The three data skills hand off to `opilot-cli-install` and `opilot-login`, so install those support skills together with them.
+The four data skills hand off to `opilot-cli-install` and `opilot-login`, so install those support skills together with them.
 
 ## Requirements
 
@@ -47,9 +48,9 @@ Check that the collection can be found. No GitHub login is needed:
 npx skills add opilot-team/opilot-skills --list
 ```
 
-You should see exactly these five skills: `opilot-ads`, `opilot-asset-library`, `opilot-cli-install`, `opilot-login` and `opilot-radar`.
+You should see exactly these six skills: `opilot-ads`, `opilot-asset-library`, `opilot-bxv-data`, `opilot-cli-install`, `opilot-login` and `opilot-radar`.
 
-### All five skills (recommended)
+### All six skills (recommended)
 
 Project scope (the current project only):
 
@@ -67,7 +68,7 @@ npx skills add opilot-team/opilot-skills --skill '*' -a claude-code -g -y
 
 Project scope is the default and installs into the current directory; run the command from your project folder. Global scope is chosen with `-g`.
 
-### Only Radar, Asset Library or Ads
+### Only Radar, Asset Library, Ads or BXV data
 
 Always include `opilot-cli-install` and `opilot-login` with a data skill.
 
@@ -105,6 +106,18 @@ Ads, global scope:
 
 ```bash
 npx skills add opilot-team/opilot-skills --skill opilot-ads --skill opilot-cli-install --skill opilot-login -a claude-code -g -y
+```
+
+BXV data, project scope:
+
+```bash
+npx skills add opilot-team/opilot-skills --skill opilot-bxv-data --skill opilot-cli-install --skill opilot-login -a claude-code -y
+```
+
+BXV data, global scope:
+
+```bash
+npx skills add opilot-team/opilot-skills --skill opilot-bxv-data --skill opilot-cli-install --skill opilot-login -a claude-code -g -y
 ```
 
 ### Windows PowerShell
