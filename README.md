@@ -11,7 +11,7 @@ Agent skills for working with Opilot data from a local coding agent. This reposi
 | `opilot-asset-library` | Read-only Asset Library videos, scenes and audio through `opilot bxv assets` | `opilot-cli-install`, `opilot-login` |
 | `opilot-radar` | Read-only BXV Radar data through `opilot bxv radar` | `opilot-cli-install`, `opilot-login` |
 | `opilot-ads` | Read-only Ads Ranking, Ads Planning and Video Metrics through `opilot bxv ads-ranking`, `ads-planning` and `video-metrics` | `opilot-cli-install`, `opilot-login` |
-| `opilot-bxv-data` | BXV data questions through `opilot bxv data`: catalog context and glossary terms, guarded read-only BigQuery queries, and data gaps, feedback and glossary proposals written only after the user explicitly accepts | `opilot-cli-install`, `opilot-login` |
+| `opilot-bxv-data` | BXV data questions through `opilot bxv data`: catalog context and glossary terms, guarded read-only BigQuery queries, and data gaps, feedback, glossary and metric proposals written only after the user explicitly accepts | `opilot-cli-install`, `opilot-login` |
 
 The four data skills hand off to `opilot-cli-install` and `opilot-login`, so install those support skills together with them.
 

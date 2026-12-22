@@ -14,8 +14,8 @@ Reviewer steps are in flow-review.md. This file covers the user's side.
 
 Stop at the first hit:
 
-1. **`context` → `terms`**: an approved definition. Use it as given; cite `glossary <slug> v<N>`.
-2. **`term search "<word>"`** (glossary mode), for a word in `missing_terms` or not matched: check synonyms and spelling without diacritics before treating it as missing.
+1. **`context` → `terms`**: with `source: glossary`, an approved definition: use it as given; cite `glossary <slug> v<N>`. With `source: metric`, a Gold metric: go to 3.
+2. **`term search "<word>"`** (glossary mode), for a word in `missing_terms` or not matched: check synonyms and spelling without diacritics before treating it as missing. For a hit with `status: published`, run `term get <slug>` and use that full definition, by `source` as in 1: search shortens definitions and leaves out parameters and formula. A `deprecated` term is no longer a definition.
 3. **`metric list`**: a Gold metric that defines the word (for example `winning_ads`). Provisional if `unverified`.
 4. **Pending proposals**: `glossary list --status submitted` (glossary mode), or in fallback mode `gap list --reason missing_source` entries starting with `[glossary]`. Tell the user a proposal exists and is not yet the standard; use it only if the user picks it as their parameter.
 5. **Nothing**: ask the user (§2).
@@ -40,7 +40,7 @@ Slug: lowercase Vietnamese without diacritics, words joined by `-` (`ad-thang`, 
 
 ## 4. Show the full draft (after "xem nháp glossary <slug>")
 
-First check conflicts: `term get <slug>` (does it already exist? then this is a new version, show what changes), `term search`, `metric list`, pending proposals.
+First check conflicts: `term get <slug>` (found: this is a new version, show what changes), `term search`, `metric list`, pending proposals (`glossary list --status submitted`, then again with `--slug <slug>`, since the list stops at 50; one for this slug blocks a new one).
 
 ```
 **Bản nháp glossary: `ad-thang`** (bản mới | thay v<N> đang dùng)
@@ -64,7 +64,7 @@ On "sửa nháp: …", show the whole draft again. Every edit needs a fresh send
 
 ## 5. Send (only after the exact phrase)
 
-Send only when the user's latest message contains `gửi đề xuất glossary: <slug>` and the slug matches the draft shown last. Any other reply, including "ok", "đồng ý", "ghi 1" or advance consent, means: no send, and repeat the phrase they would need.
+Send only when the user's whole latest message is `gửi đề xuất glossary: <slug>` and the slug matches the draft shown last. Any other reply, including "ok", "đồng ý", "ghi 1" or advance consent, means: no send, and repeat the phrase they would need.
 
 **Glossary mode.** Write the draft to a temp file `draft.json`, then run `opilot bxv data glossary propose --file draft.json`:
 
@@ -78,7 +78,7 @@ Send only when the user's latest message contains `gửi đề xuất glossary: 
   "columns": ["dataset.table.column"],
   "related": ["don-giao"],
   "exceptions": "…",
-  "example": { "period": "…", "value": "…", "source": "…" },
+  "example": "<kỳ>: <giá trị> (<nguồn>)",
   "question_codes": ["E1"],
   "source_query_ids": ["…"]
 }

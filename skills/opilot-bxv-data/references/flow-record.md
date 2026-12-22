@@ -11,6 +11,7 @@ Add a proposal block at the end of an answer only when at least one applies:
 | A part of the question could not be answered (no source, no join key, blocked, stale) | `gap` |
 | The user confirmed a result against a known number, or said it was wrong | `feedback` on that `query_id` |
 | The user gave a business definition ("ad mới = phân phối đầu trong 7 ngày"), a threshold, or a correction | **not here**: use the "Glossary còn thiếu" review line (flow-glossary.md) |
+| The user wants a calculation saved so everyone gets the same number | **not here**: flow-metric.md |
 | A query answered a repeated question well and was checked against a known number | `draft` (Silver example candidate) |
 | The user describes a table/column meaning the catalog lacks | `draft` (Bronze description) |
 
@@ -43,8 +44,8 @@ Text rules for anything written: no customer names, phone numbers, addresses, ra
 - **"bỏ" or no reply:** write nothing. Do not ask again this conversation.
 - Acceptance covers only the items and text shown. A new item needs a new proposal.
 - A vague "ok" after several proposals in different messages applies only to the latest block.
-- **Advance consent** ("nếu thiếu thì ghi gap luôn") in the same message as the question counts as acceptance for ordinary `gap` items only, at most 3, built exactly as the proposal rules say. Show each written text and its result. Feedback and drafts still need acceptance after the user has seen them.
-- **Glossary is never accepted here.** "ok", "ghi N" or advance consent never sends a glossary proposal (`glossary propose` or a `[glossary]` gap). Only the exact phrase in flow-glossary §5 does.
+- **Advance consent** ("nếu thiếu thì ghi gap luôn") is not acceptance: the user has not seen the text yet. Show the proposal block and wait.
+- **Glossary and metrics are never accepted here.** "ok", "ghi N" or advance consent never sends a glossary proposal (`glossary propose` or a `[glossary]` gap) or a `metric propose`. Only the exact phrases in flow-glossary §5 and flow-metric §4 do.
 
 ## Drafts (no write command exists yet)
 
@@ -52,4 +53,3 @@ For `draft` items, after acceptance produce the finished text for the user to fo
 
 - **Bronze description** (for DataHub Documentation): `Dùng để / Mỗi dòng là / Khóa join / Cập nhật / Lưu ý / Từ khóa`. Only state an update schedule that was confirmed.
 - **Silver candidate** (for a dev to add to `curated.ts`): table, purpose, grain, join keys, keywords (VN with/without diacritics + EN), example SQL that was actually run with its `query_id` and the known number it matched, question codes, caveats.
-- **Gold metric** (for a dev to add to `metrics.ts`, usually after a glossary term is approved): metric name, business definition, formula and unit, source tables, parameters, known correct number with period and source, exceptions, question codes, the person who owns the definition. A new metric stays `unverified` until a dev reconciles it; never say it is verified.
