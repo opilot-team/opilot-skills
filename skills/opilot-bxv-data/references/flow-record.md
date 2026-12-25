@@ -1,6 +1,6 @@
 # Flow: Record (propose at the end, write after acceptance)
 
-The goal: every new or unanswered question leaves a trace the data team can act on, without anything being written that the user did not see and accept.
+The goal: every new or unanswered question leaves a trace the data team can act on, without anything being written that the user did not see and accept. Two writes are the exception (flow-memory): `metric run --save` for a question one metric answers (not the cases of §6), and `feedback` on a saved way when the user says it is wrong and why. "cách lấy này sai" goes to the saved way (flow-memory §8), not to `feedback` on a `query_id`.
 
 ## When to propose
 

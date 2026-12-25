@@ -1,5 +1,5 @@
 {
   "name": "opilot-bxv",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Opilot CLI setup, login, and BXV Radar, Ads, Asset Library and data skills."
 }

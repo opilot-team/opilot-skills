@@ -6,7 +6,7 @@ For the people who maintain BXV context: the data team and anyone reviewing glos
 
 1. `opilot bxv data gap list --limit 200` (or filter by `--reason` / `--question-code`).
 2. Group by question code (no code: "chưa có mã"), then by reason. Count duplicates of the same missing thing.
-3. Mark repeated gaps as known blockers and the rest as new. Re-check each blocker live (`search`, `schema`, `context`) before saying it is still missing.
+3. Mark repeated gaps as known blockers and the rest as new. Re-check each blocker live (`search`, `schema`, `context "<question>" --full`) before saying it is still missing.
 4. Suggest the next action per group, most-asked first:
    - `missing_source` → a new table or view, or a DataHub description if the table exists but was not found.
    - `missing_join_key` → a mapping table or a Silver example with the join.

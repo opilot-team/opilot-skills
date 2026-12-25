@@ -14,7 +14,7 @@ Reviewer steps are in flow-review.md. This file covers the user's side.
 
 Stop at the first hit:
 
-1. **`context` → `terms`**: with `source: glossary`, an approved definition: use it as given; cite `glossary <slug> v<N>`. With `source: metric`, a Gold metric: go to 3.
+1. **`context "<question>" --full` → `terms`** (in Ask you have them already): with `source: glossary`, an approved definition: use it as given; cite `glossary <slug> v<N>`. With `source: metric`, a Gold metric: go to 3.
 2. **`term search "<word>"`** (glossary mode), for a word in `missing_terms` or not matched: check synonyms and spelling without diacritics before treating it as missing. For a hit with `status: published`, run `term get <slug>` and use that full definition, by `source` as in 1: search shortens definitions and leaves out parameters and formula. A `deprecated` term is no longer a definition.
 3. **`metric list`**: a Gold metric that defines the word (for example `winning_ads`). Provisional if `unverified`.
 4. **Pending proposals**: `glossary list --status submitted` (glossary mode), or in fallback mode `gap list --reason missing_source` entries starting with `[glossary]`. Tell the user a proposal exists and is not yet the standard; use it only if the user picks it as their parameter.

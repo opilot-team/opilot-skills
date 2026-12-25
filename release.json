@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "releaseId": "0.5.0",
-  "cliVersion": "0.5.0",
+  "releaseId": "0.6.0",
+  "cliVersion": "0.6.0",
   "installerVersion": "1.7.6",
   "files": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "33bdb7d0d8ce55e2f048cf79694ba9060ce5570fac42df9400bb9b8810b7a79a"
+      "sha256": "9151dbb7272928b2cc26bc24806a04822616de867a676025f334f74ccd3577b8"
     },
     {
       "path": "LICENSE",
@@ -46,23 +46,27 @@
     },
     {
       "path": "skills/opilot-bxv-data/SKILL.md",
-      "sha256": "35eda40b3ad17563da0b82e2c1c2baa650d6fd9022f297bd2750e72a515d75f1"
+      "sha256": "73e5a82468c496e6ce2761f764ebe4a2f2b58338e05bf7645f8b6e8acd4ba43c"
     },
     {
       "path": "skills/opilot-bxv-data/references/cli.md",
-      "sha256": "77ef0f38ac056eb83935bcbe4729b799d170901e1239dc449155c26d9fc10a4d"
+      "sha256": "e93090f5670c016299038cb12b0d4bab87f0ea06ba7b01f4beba7cd3c35f870a"
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-ask.md",
-      "sha256": "7fd0e872839362b51bfe274b5e7d9d960d63520b8cfc3e06cf4bd0401c70e526"
+      "sha256": "2674c146315e86e2e76c7349683fe239298597794c6f7a3d592dab13fc7671e2"
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-explore.md",
-      "sha256": "711ff8013d92e3f9580a15892e1c89dfb4d17926188fd6b7e6ae313585062910"
+      "sha256": "2f19cb11625465a3b17fa12452dd60db4b257fee3a965a1c5e335275229cc0ef"
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-glossary.md",
-      "sha256": "119357d2c87f04eec597d81b240b564a8ce3c01be6501b744f1aafa2d631022b"
+      "sha256": "c6db27c0776104966e996a86b1900dba5266b3d1e05d9b1ca700329deed8b6a0"
+    },
+    {
+      "path": "skills/opilot-bxv-data/references/flow-memory.md",
+      "sha256": "9a9e564491cbea21020c64561b9c94e1d13d8e3427541d4f554a1ed8dd67b723"
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-metric.md",
@@ -70,11 +74,11 @@
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-record.md",
-      "sha256": "72a6efb5e7e6af2fa0094fc558e8081b5a5e9fe77e566bad51cc77189f823774"
+      "sha256": "4ff618e35abca4767d20b8e674208512301c9b097247dca2af942045bc4c2133"
     },
     {
       "path": "skills/opilot-bxv-data/references/flow-review.md",
-      "sha256": "459a45762e83c3a83851c097de91f619beac1f410ecfc63dd416834cb31897f6"
+      "sha256": "66cd63185a18296638fb6d4b6679e67e869a2cbae2a685546c53e333293fbfd4"
     },
     {
       "path": "skills/opilot-cli-install/SKILL.md",
